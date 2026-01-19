@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A professional portfolio showcasing web development projects, technical skills, and experience in creating responsive and accessible websites.">
+    <title>Web Developer Portfolio - Projects & Skills</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="home" role="banner">
+        <h1>Welcome to My Portfolio</h1>
+        <nav role="navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about-me">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main role="main">
+        <article>
+            <section id="about-me">
+                <h2>About Me</h2>
+                <p>Hello! I'm a passionate developer with a love for creating innovative solutions. With experience in web development, I enjoy building user-friendly applications and learning new technologies. When I'm not coding, you can find me exploring new places or reading about the latest in tech.</p>
+            </section>
+            <section id="projects">
+                <h2>Projects</h2>
+                <div class="filter-buttons">
+                    <button onclick="filterProjects('all')">All</button>
+                    <button onclick="filterProjects('frontend')">Frontend</button>
+                    <button onclick="filterProjects('fullstack')">Fullstack</button>
+                </div>
+                <article data-category="fullstack">
+                    <h3>Project 1: E-commerce Website</h3>
+                    <figure>
+                        <img src="project1.jpg" alt="Screenshot of an e-commerce website homepage displaying product grid, navigation menu, and shopping cart functionality" width="300">
+                        <figcaption>A fully responsive e-commerce platform built with React and Node.js</figcaption>
+                    </figure>
+                    <p>This project showcases my skills in full-stack development, featuring user authentication, product catalog, shopping cart, and payment integration.</p>
+                </article>
+                <article data-category="frontend">
+                    <h3>Project 2: Weather App</h3>
+                    <figure>
+                        <img src="project2.jpg" alt="Screenshot of a weather application interface showing current weather conditions, temperature, and location search" width="300">
+                        <figcaption>A mobile-friendly weather application using modern APIs</figcaption>
+                    </figure>
+                    <p>Developed a weather forecasting app that provides real-time weather data, forecasts, and location-based services using JavaScript and external APIs.</p>
+                </article>
+                <article data-category="frontend">
+                    <h3>Project 3: Portfolio Website</h3>
+                    <figure>
+                        <img src="project3.jpg" alt="Screenshot of a personal portfolio website with sections for about, projects, and contact information" width="300">
+                        <figcaption>A personal portfolio website demonstrating web development skills</figcaption>
+                    </figure>
+                    <p>This responsive portfolio site highlights my projects, skills, and experience, built with HTML, CSS, and JavaScript for optimal performance and accessibility.</p>
+                </article>
+            </section>
+            <section id="skills">
+                <h2>Skills</h2>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>MongoDB</li>
+                    <li>Git & GitHub</li>
+                    <li>Responsive Web Design</li>
+                    <li>RESTful APIs</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                </ul>
+            </section>
+            <section id="contact">
+                <h2>Contact</h2>
+                <form id="contact-form">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error" id="name-error"></span>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error" id="email-error"></span>
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error" id="message-error"></span>
+                    
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </article>
+    </main>
+    <footer role="contentinfo">
+        <!-- Footer content goes here -->
+    </footer>
+    
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
